@@ -1211,7 +1211,8 @@
       "src": "db:b1f57d705d93233a24da9e8b4f77d2a4",
       "msg": "Pose, but outfit is good too (minus hat… unless halloween? hmm…)."
     },
-    "db:594c19b75c966767dcfac988860671db"
+    "db:594c19b75c966767dcfac988860671db",
+    "tw:HLfb5mkagAAETFx"
   ],
   "legs and thighs": [
     {
@@ -1515,7 +1516,9 @@
       "msg": "Pose, but outfit is good too (minus hat… unless halloween? hmm…)."
     },
     "tw:HVd9sC3aoAA19tT",
-    "tw:HV1hYAIbEAAotrj.jpg"
+    "tw:HV1hYAIbEAAotrj.jpg",
+    "tw:HW1qBVbbUAAljO5",
+    "tw:HMgSmnzWEAATol7"
   ],
   "butt": [
     "tw:GtXnmZTa4AAhhVa",
@@ -1860,7 +1863,11 @@
     "tw:HUzO92naAAALgoH",
     "tw:HVLpDq6a4AAvpl6",
     "tw:HVhA2pHb0AAOM8I",
-    "tw:GerPK5jaoAAvep0.jpg"
+    "tw:GerPK5jaoAAvep0.jpg",
+    [
+      "tw:HR57PFtbMAAog0q.jpg",
+      "tw:HR57OZNbQAEGBV6.jpg"
+    ]
   ],
   "trad japanese attire": [
     "db:243e323c7fa487f26d4d50222d4dcd3e",
@@ -1922,7 +1929,8 @@
       "tw:HQPeJoGaIAAGXt-",
       "tw:HQPeJoKaIAAQVUC"
     ],
-    "https://amnibus-event.s3.amazonaws.com/wp-content/uploads/72296951a783376818e724b8b0031626.jpg"
+    "https://amnibus-event.s3.amazonaws.com/wp-content/uploads/72296951a783376818e724b8b0031626.jpg",
+    "tw:HLfb5mkagAAETFx"
   ],
   "sporty": [
     "Wo3vq77.jpeg",
@@ -2181,7 +2189,8 @@
     "tw:GwF-Q2WXMAAabun",
     "tw:GecV6yqbIAAZqv5",
     "tw:HULzh_IbEAApJO_",
-    "tw:HVTnI4ea8AAI8TO"
+    "tw:HVTnI4ea8AAI8TO",
+    "tw:HMgSmnzWEAATol7"
   ],
   "casual": [
     "tw:GYbzDK_a4AAQRkL",
@@ -2520,7 +2529,8 @@
     "tw:GuvtQTTWMAA4ifq.jpg",
     "db:db427b65986891a819f3d44eb8eea804",
     "tw:GerPK5jaoAAvep0.jpg",
-    "tw:HV1hYAIbEAAotrj.jpg"
+    "tw:HV1hYAIbEAAotrj.jpg",
+    "tw:HMgSmnzWEAATol7"
   ],
   "intimate": [
     [
@@ -2669,7 +2679,9 @@
     "tw:HRWdSj0bsAEbUiN",
     "tw:GiTDo9paQAAnTAO",
     "tw:HAvINZGa4AAL9_j",
-    "tw:HUHDZ58bYAAkPgl"
+    "tw:HUHDZ58bYAAkPgl",
+    "tw:E_8vGYEVIAo0PUi",
+    "tw:HWlrOLUaYAA1Bbu.jpg"
   ],
   "white shirt": [
     {
@@ -2937,6 +2949,36 @@
     "tw:HNI-MpjXYAASVbX",
     "tw:HVd9sC3aoAA19tT"
   ],
+  "covers": [
+    {
+      "src": "KaoHIXF.png",
+      "msg": "Does this count…?\n\nALSO\nI've had this in my requests on and off albeit without particular covers in mind.\nTurns out it's surprisingly hard to find something fitting with enough artistic interest! Struggling a lot to find more full-body stuff in particular or something in <a href=\"https://puu.sh/KVKgU/bec5305ae6.jpg\">this</a> direction. I liked both examples you posted though, so one of those or others you might have had lying around already would be fine!\n\n<small>PS. Put this together half for future use and to offer some choice. If this is all too much, I'd like to suggest the tongue out one or Harper's Bazaar's glowy orb one! Or this one if it counts!</small>"
+    },
+    "NINMMXD.jpeg",
+    "Zux3l5C.jpeg",
+    "pIAvoCy.jpeg",
+    "WU8vead.jpeg",
+    "Q5Zglk4.jpeg",
+    {
+      "src": [
+        "https://glscollective.com/wp-content/uploads/2021/10/jonathan-borba-MkqVieSpi5U-unsplash.jpg",
+        "https://miro.medium.com/v2/resize:fit:4800/format:webp/0*6X6jYIt6hB29sTm9"
+      ],
+      "title": "Extra",
+      "msg": "Model shots not from mags (?) but fitting the vibe."
+    },
+    "YTs1Ce0.jpeg",
+    {
+      "src": "Vn709t0.jpeg",
+      "msg": "Liked the idea here but the \"high fashion\" style of outfit's not my thing, heh."
+    },
+    "NpRVu0o.jpeg",
+    {
+      "src": "http://www.moshimoshi-nippon.jp/wp/wp-content/uploads/2017/05/LARME028_hyo1.jpg",
+      "title": "",
+      "msg": "BIG bow, even bigger than hers!"
+    }
+  ],
   "fun and silly": [
     "db:f687448d845c30cafbd301332733ef00",
     "db:0d9c6af049f85df48beffcd8ee3baf7c",
@@ -2994,7 +3036,11 @@
     ],
     "tw:HLgJKvrbQAAQxt-",
     "tw:G9AcEVNboAAsrVR",
-    "tw:HR3UzWXbgAAJQbz"
+    "tw:HR3UzWXbgAAJQbz",
+    {
+      "src": "tw:HW1v2bxbkAAwtIY",
+      "msg": "Right side. More about the pose/concept than the uniform."
+    }
   ],
   "cosplay": [
     {
@@ -3146,6 +3192,11 @@
     {
       "src": "https://gbf.wiki/images/thumb/3/36/Npc_profile_3040533000_01.png/800px-Npc_profile_3040533000_01.png.webp",
       "title": "Sato, Granblue Fantasy",
+      "msg": ""
+    },
+    {
+      "src": "https://umamusu.wiki/w/thumb.php?f=Phalaenopsis_%28Proto%29.png&width=682",
+      "title": "Phalaenopsis, Umamusume",
       "msg": ""
     }
   ],
@@ -3325,7 +3376,8 @@
       "https://gbf.wiki/images/thumb/9/9d/Npc_profile_3040301000_02.png/800px-Npc_profile_3040301000_02.png.webp"
     ],
     "https://gbf.wiki/images/thumb/1/14/Npc_profile_3040429000_01.png/800px-Npc_profile_3040429000_01.png.webp",
-    "tw:HVxE9NXbkAAb8wV"
+    "tw:HVxE9NXbkAAb8wV",
+    "tw:GazbVXsasAAJRyi"
   ],
   "special days": [
     "tw:G5eQglSbcAAqc4s"
