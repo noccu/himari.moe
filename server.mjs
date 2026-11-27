@@ -33,6 +33,8 @@ async function downloadExternal(href, albName) {
     const pUrl = new URL(href)
     let fn = fspath.basename(pUrl.pathname)
     if (pUrl.host == "cdn.bsky.app") fn = fn.slice(0, -5)
+    fn = fn.replace(/[<>:/"*\\|?\0\t\b]/g, "_")
+
     let savePath = fspath.join(ARCHIVE_ROOT, albName, fn)
     const existing = fs.globSync(savePath + "*")
     if (existing.length == 1) return
